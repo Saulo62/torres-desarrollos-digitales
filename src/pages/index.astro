@@ -1,11 +1,114 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
+import Layout from "../layouts/Layout.astro";
+import Hero from "../components/Hero.astro";
+import Services from "../components/Services.astro";
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const title = "Torres Desarrollos Digitales | Páginas web para negocios (CDMX/Edomex)";
+const description =
+  "Creamos páginas web rápidas y modernas para negocios (restaurantes, doctores, tiendas). SEO local, WhatsApp, menús/catálogos y más.";
 ---
 
-<Layout>
-	<Welcome />
+<Layout title={title} description={description}>
+  <Hero />
+  <Services />
+
+  <!-- PROYECTOS -->
+  <section id="proyectos" class="py-20 px-6 bg-white">
+    <div class="mx-auto max-w-6xl">
+      <div class="mx-auto max-w-2xl text-center tdd-reveal">
+        <h2 class="text-3xl font-bold tracking-tight">Proyectos</h2>
+        <p class="mt-3 text-gray-600">
+          Ejemplos de páginas diseñadas para convertir visitas en clientes.
+        </p>
+      </div>
+
+      <div class="mt-12 grid gap-6 md:grid-cols-3">
+        <a href="#contacto" class="rounded-3xl border border-black/5 bg-gray-50 p-6 transition hover:-translate-y-1 hover:shadow-md">
+          <h3 class="font-semibold">Demo · Restaurante</h3>
+          <p class="mt-2 text-sm text-gray-600">
+            Menú digital, WhatsApp, horarios y ubicación.
+          </p>
+        </a>
+
+        <a href="#contacto" class="rounded-3xl border border-black/5 bg-gray-50 p-6 transition hover:-translate-y-1 hover:shadow-md">
+          <h3 class="font-semibold">Demo · Doctor</h3>
+          <p class="mt-2 text-sm text-gray-600">
+            Servicios, contacto y agenda de citas.
+          </p>
+        </a>
+
+        <a href="#contacto" class="rounded-3xl border border-black/5 bg-gray-50 p-6 transition hover:-translate-y-1 hover:shadow-md">
+          <h3 class="font-semibold">Demo · Tienda</h3>
+          <p class="mt-2 text-sm text-gray-600">
+            Catálogo de productos y pedidos por WhatsApp.
+          </p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section id="proceso" class="py-20 px-6 bg-gray-50">
+    <div class="mx-auto max-w-6xl">
+      <div class="mx-auto max-w-2xl text-center tdd-reveal">
+        <h2 class="text-3xl font-bold tracking-tight">
+          Proceso simple, resultados claros
+        </h2>
+        <p class="mt-3 text-gray-600">
+          Sin vueltas ni tecnicismos innecesarios.
+        </p>
+      </div>
+
+      <div class="mt-12 grid gap-6 md:grid-cols-4">
+        <div class="rounded-2xl bg-white p-6 shadow-sm">
+          <strong>1. Diagnóstico</strong>
+          <p class="mt-2 text-sm text-gray-600">
+            Entendemos tu negocio y tus objetivos.
+          </p>
+        </div>
+        <div class="rounded-2xl bg-white p-6 shadow-sm">
+          <strong>2. Demo rápido</strong>
+          <p class="mt-2 text-sm text-gray-600">
+            Te mostramos una primera versión en días.
+          </p>
+        </div>
+        <div class="rounded-2xl bg-white p-6 shadow-sm">
+          <strong>3. Ajustes</strong>
+          <p class="mt-2 text-sm text-gray-600">
+            Refinamos diseño y contenido.
+          </p>
+        </div>
+        <div class="rounded-2xl bg-white p-6 shadow-sm">
+          <strong>4. Publicación</strong>
+          <p class="mt-2 text-sm text-gray-600">
+            Tu web lista para recibir clientes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section id="testimonios" class="py-20 px-6 bg-white">
+    <div class="mx-auto max-w-6xl">
+      <div class="mx-auto max-w-2xl text-center tdd-reveal">
+        <h2 class="text-3xl font-bold tracking-tight">Opiniones</h2>
+        <p class="mt-3 text-gray-600">
+          Clientes satisfechos con resultados reales.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="py-20 px-6 bg-gray-50">
+    <div class="mx-auto max-w-6xl">
+      <div class="mx-auto max-w-2xl text-center tdd-reveal">
+        <h2 class="text-3xl font-bold tracking-tight">Contacto</h2>
+        <p class="mt-3 text-gray-600">
+          Usa el botón “Cotizar” para empezar hoy mismo.
+        </p>
+      </div>
+    </div>
+  </section>
 </Layout>
